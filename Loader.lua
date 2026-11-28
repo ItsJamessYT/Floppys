@@ -1,7 +1,11 @@
 local Players = game:GetService("Players")
 
 local scripts = {
-    [123456789] = "Placeholder.lua"
+    [73621314943835] = "GTCC.lua"
+    [93423903185374] = "GuessMyVideogame.lua"
+    [99066225512279] = "NameThemAll.lua"
+    [133787291114459] = "DrawAnFlag.lua"
+    [132984977120899] = "GTFOS.lua"
    
 }
 
