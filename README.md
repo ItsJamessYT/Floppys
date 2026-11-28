@@ -3,7 +3,7 @@ A lightweight and minimal Roblox hub focused on simplicity, performance, and usa
 
 ## Features
 
-- Clean and minimal interface
+- Clean and minimal interface (Wind UI)
 - Lightweight execution
 - Simple navigation
 - Multiple built-in utilities
