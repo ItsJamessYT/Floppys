@@ -1,12 +1,11 @@
 local Players = game:GetService("Players")
 
 local scripts = {
-    [73621314943835] = "GTCC.lua"
-    [93423903185374] = "GuessMyVideogame.lua"
-    [99066225512279] = "NameThemAll.lua"
-    [133787291114459] = "DrawAnFlag.lua"
+    [73621314943835] = "GTCC.lua",
+    [93423903185374] = "GuessMyVideogame.lua",
+    [99066225512279] = "NameThemAll.lua",
+    [133787291114459] = "DrawAnFlag.lua",
     [132984977120899] = "GTFOS.lua"
-   
 }
 
 local file = scripts[game.PlaceId]
@@ -16,18 +15,26 @@ if not file then
     return
 end
 
-local url = "https://raw.githubusercontent.com/ItsJamessYT/Lunix/main/" .. file
+local url = "https://raw.githubusercontent.com/ItsJamessYT/Floppys/main/" .. file
 
-local source = game:HttpGet(url)
+local success, source = pcall(function()
+    return game:HttpGet(url)
+end)
 
-if not source or source == "" then
+if not success or not source or source == "" then
+    warn("Failed to download script: " .. file)
     return
 end
 
-local func = loadstring(source)
+local func, err = loadstring(source)
 
 if not func then
+    warn("Compilation error: " .. tostring(err))
     return
 end
 
-func()
+local ok, runtimeError = pcall(func)
+
+if not ok then
+    warn("Execution error: " .. tostring(runtimeError))
+end
