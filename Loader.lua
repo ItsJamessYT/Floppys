@@ -6,7 +6,8 @@ local scripts = {
     [99066225512279] = "NameThemAll.lua",
     [133787291114459] = "DrawAnFlag.lua",
     [132984977120899] = "GTFOS.lua",
-    [114122724051462] = "SpotnMark.lua"
+    [114122724051462] = "SpotnMark.lua",
+    [73510616462829] = "FoldthePaper.lua"
 }
 
 local file = scripts[game.PlaceId]
