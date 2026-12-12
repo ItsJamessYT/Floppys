@@ -8,7 +8,8 @@ local scripts = {
     [132984977120899] = "GTFOS.lua",
     [73510616462829] = "FoldthePaper.lua",
     [140125813642517] = "PAPG.lua",
-    [134649509355224] = "SnipeforAnimals.lua"
+    [134649509355224] = "SnipeforAnimals.lua",
+    [139988436996662] = "StoptheTimer.lua",
 }
 
 local file = scripts[game.PlaceId]
